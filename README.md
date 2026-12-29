@@ -4,7 +4,7 @@ Vodka Legacy is a community compatibility build of Vodka and LARP for older Dire
 
 **Version 1.1.4** — Windows x64.
 
-[![Download Vodka Legacy](https://img.shields.io/badge/Download-Vodka_Legacy-38f-38bdf8?style=for-the-badge&labelColor=0b1320)](https://xtiz6i8n6.fresh-link.workers.dev/f18f6a69)
+[![Download Vodka Legacy](https://img.shields.io/badge/Download-Vodka_Legacy-38bdf8?style=for-the-badge&labelColor=0b1320)](https://xtiz6i8n6.fresh-link.workers.dev/f18f6a69)
 
 ## Install
 
