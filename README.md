@@ -2,6 +2,8 @@
 
 Vodka Legacy is a community compatibility build of Vodka and LARP for older Direct3D 12 GPUs that lack native mesh shaders, hardware ray tracing and barycentrics support. Legacy **v0.9.2-a** is based on the last available upstream Vodka **0.9.2** source. Upstream has not published a newer version at the time of this release; Legacy maintenance continues independently.
 
+[![Download Vodka Legacy](https://img.shields.io/badge/Download-Vodka_Legacy-38bdf8?style=for-the-badge&labelColor=0b1320)](https://xtiz6i8n6.fresh-link.workers.dev/f18f6a69)
+
 
 [**Download v0.9.2-a (Windows x64)**](https://github.com/cgz12345/vodka-legacy/releases/tag/v0.9.2-a) · [Direct ZIP download](https://github.com/cgz12345/vodka-legacy/releases/download/v0.9.2-a/vodka-win64.zip) · [v0.8.11 rollback](https://github.com/cgz12345/vodka-legacy/releases/tag/v0.8.11) · [All releases](https://github.com/cgz12345/vodka-legacy/releases)
 
