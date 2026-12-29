@@ -9,7 +9,7 @@ Vodka Legacy is a community compatibility build of Vodka and LARP for older Dire
 ## Install
 
 1. Download the archive and extract it into a fresh writable directory.
-2. Run odka-launcher.exe and select your game directory.
+2. Run vodka-launcher.exe and select your game directory.
 3. Start with default settings and frame generation off.
 
 ## Notes
